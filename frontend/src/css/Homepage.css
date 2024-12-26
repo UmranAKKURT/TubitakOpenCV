@@ -1,0 +1,129 @@
+.slideshow {
+  position: relative;
+  width: 100%;
+  height: 100px; /* Yüksekliği ihtiyaca göre ayarla */
+  overflow: hidden;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 75px;
+  padding-bottom: 75px;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: fade 6s infinite;
+}
+
+.slide:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.slide:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.slide:nth-child(3) {
+  animation-delay: 4s;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  40% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.sertifika-container {
+  text-align: center;
+  background-color: #fa8072; /* Belirttiğiniz renk arka plan olarak ayarlandı */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Hafif gölge */
+  max-width: 600px;
+  margin: 50px auto;
+  margin-top: 70px;
+  color: #fff; /* Yazı rengi beyaz */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.sertifika-b {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ffffff; /* Başlık beyaz */
+  margin-bottom: 20px;
+}
+
+.sertifika-p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #fdfdfd; /* Yazı için yumuşak bir beyaz tonu */
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sertifika-button {
+  background-color: #ffffff; /* Buton beyaz */
+  color: #fa8072; /* Yazı rengi olarak belirttiğiniz renk */
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.sertifika-button:hover {
+  background-color: #fa8072; /* Hover durumunda arka plan renk değişimi */
+  color: #ffffff; /* Hover durumunda yazı rengi beyaz */
+}
+.gif-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: fit-content;
+  background-color: #ffffff;
+  transition: duration 2s;
+  transition: ease 3s;
+  animation: colorChange 4s infinite;
+}
+.gif {
+  width: 25%;
+  object-fit: cover;
+  opacity: 5s;
+}
+
+@keyframes colorChange {
+  0% {
+    background-color: #ee7370; /* İlk renk */
+  }
+  50% {
+    background-color: #9c145a; /* İkinci renk */
+  }
+  100% {
+    background-color: #ee7370; /* İlk renge geri dön */
+  }
+}
+.img-container {
+  display: flex;
+  width: 100%;
+  height: 250px;
+  margin-top: 150px;
+  border: solid;
+  border-color: #fa8072;
+}
+.img-combined {
+  object-fit: fill;
+  overflow: hidden;
+}

@@ -1,0 +1,49 @@
+.slideshow {
+  text-align: center;
+
+  background-color: #fff;
+  padding-bottom: 200px;
+}
+
+.slideshow-header {
+  font-size: 1.2rem;
+  color: #888;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  margin-top: 25px;
+}
+
+.slide-content {
+  margin-top: 15px;
+  position: relative;
+  transition: opacity 0.5s ease-in-out; /* Geçiş süresi */
+}
+
+.slide-content.fade-in {
+  opacity: 1; /* Görünür */
+}
+
+.slide-content.fade-out {
+  opacity: 0; /* Görünmez */
+}
+
+.slide-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fa8072;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 150px;
+  height: 5px;
+  background-color: #6a1b9a; /* Mor renk */
+  margin: 0 auto 20px;
+}
+
+.slide-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
