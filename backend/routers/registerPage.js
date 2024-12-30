@@ -4,7 +4,7 @@ const { join } = require("path");
 const User = require(join(__dirname, "..", "model", "userModel.js"));
 const { sendSms } = require("../services/smsService");
 
-// Telefon numarasını +90 formatına çeviren yardımcı fonksiyon
+// Telefon numarasını +90 formatına çeviren yardımcı fonksiyondur.
 const formatPhoneNumber = (phone) => {
   if (phone.startsWith("0")) {
     return "+90" + phone.slice(1); // 0 ile başlıyorsa +90 ekle
